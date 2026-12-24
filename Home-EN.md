@@ -16,6 +16,8 @@ your personal media collections.
 
 ## Documentation
 
+- [Planned features](Features-EN)
+
 - [Server administration](Administration-EN)
 - [Installation and updates](APT-EN)
 - [Release channels](Channels-EN)

@@ -16,6 +16,8 @@ y consultar tus colecciones personales.
 
 ## Documentación
 
+- [Funciones previstas](Funciones-ES)
+
 - [Administración del servidor](Administracion-ES)
 - [Instalación y actualizaciones](APT-ES)
 - [Canales de distribución](Canales-ES)

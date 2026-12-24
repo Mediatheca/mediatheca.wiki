@@ -16,6 +16,8 @@ consulter vos collections personnelles.
 
 ## Documentation
 
+- [Fonctionnalités prévues](Fonctionnalites-FR)
+
 ### Administration
 
 - [Administration du serveur](Administration-FR)
