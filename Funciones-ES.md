@@ -75,6 +75,25 @@ Catálogo oficial y comunitario de extensiones.
 Interfaces intercambiables y API documentadas.
 Sin cuentas externas obligatorias.
 
+## Mediatheca, con o sin servidor
+
+Las aplicaciones nativas de Mediatheca están diseñadas
+para funcionar también como reproductores multimedia locales autónomos.
+
+- Reproducción directa de archivos de audio y video.
+- Lectura de libros digitales, PDF, cómics y manga.
+- Apertura de archivos directamente desde tu dispositivo.
+- Colas de reproducción, marcadores y posiciones de reanudación.
+- Funcionamiento sin servidor, sin cuenta y sin conexión a Internet.
+
+Función prevista, sujeta a desarrollo y validación.
+Disponibilidad según las plataformas y versiones.
+
+## FuriOS
+
+Una aplicación nativa para Linux móvil ARM64 está prevista
+desde la V1, en formato DEB, sin depender de Android.
+
 ## Evoluciones futuras
 
 - Creación de una radio personal: en estudio.

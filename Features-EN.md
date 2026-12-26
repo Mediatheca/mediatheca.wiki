@@ -74,6 +74,25 @@ Official and community extension catalog.
 Interchangeable interfaces and documented APIs.
 No mandatory external account.
 
+## Mediatheca, with or without a server
+
+Native Mediatheca applications are designed to also
+operate as standalone local media players.
+
+- Direct playback of audio and video files.
+- Reading ebooks, PDFs, comics and manga.
+- Opening files directly from your device.
+- Playback queues, bookmarks and resume positions.
+- No server, account or Internet connection required.
+
+Planned feature, subject to development and validation.
+Availability depends on platforms and releases.
+
+## FuriOS
+
+A native ARM64 mobile Linux application is planned for V1,
+distributed as a DEB package, without relying on Android.
+
 ## Future developments
 
 - Personal radio broadcasting: under study.
